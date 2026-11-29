@@ -283,10 +283,6 @@ body.nocur,body.nocur *{cursor:none!important}
 #s7 .av p span{color:var(--dim)}
 
 /* ---------- 08 · Forum Zones / Medtech battle ---------- */
-#s8 .box{left:100px;top:196px;width:1720px;height:794px;overflow:hidden}
-#s8 .box::before{background:radial-gradient(ellipse at 50% 50%,rgba(0,255,65,.30) 0%,rgba(0,140,40,.18) 40%,rgba(2,15,5,.9) 100%)}
-#s8 .vl{position:absolute;top:248px;writing-mode:vertical-rl;font:400 60px/1 var(--f-pix);color:var(--g);text-shadow:var(--glow);white-space:nowrap}
-#s8 .vl.a{left:214px}#s8 .vl.b{left:1646px}
 .phone{position:absolute;width:376px;height:752px;border-radius:52px;padding:14px;background:linear-gradient(145deg,#1b211c,#070907);
   box-shadow:0 0 0 2px var(--line),0 0 34px rgba(0,255,65,.45),inset 0 0 0 2px #2b332c}
 .phone .scr{position:relative;width:100%;height:100%;border-radius:40px;overflow:hidden;background:#000}
@@ -294,8 +290,6 @@ body.nocur,body.nocur *{cursor:none!important}
 .phone .scr .ph{border:0;box-shadow:none}
 .phone .notch{position:absolute;left:50%;top:14px;width:120px;height:28px;margin-left:-60px;background:#070907;border-radius:0 0 16px 16px;z-index:9}
 .phone .notch::after{content:'';position:absolute;left:50%;top:9px;width:44px;height:6px;margin-left:-22px;border-radius:3px;background:#1d241e}
-#s8 .pa{left:420px;top:218px}
-#s8 .pb{left:1124px;top:218px}
 
 /* ---------- 09 · За рамками KPI ---------- */
 #s9 .la{left:100px;top:186px}
@@ -482,22 +476,6 @@ body.nocur,body.nocur *{cursor:none!important}
 #s7 .stats .n{font-size:45px}
 #s7 .stats .l{font-size:16px;letter-spacing:.4px}
 #s7 .stats .sep{flex:none}
-#s8 .forum-details{position:absolute;top:274px;width:270px;color:var(--hi)}
-#s8 .zone-details{left:128px}
-#s8 .prize-details{left:1523px}
-#s8 .forum-details h3{font:400 28px/1.1 var(--f-pix);color:var(--g);white-space:nowrap;text-shadow:var(--glow)}
-#s8 .forum-total{margin:32px 0 24px;padding:16px 0;border-block:1px solid var(--line);display:flex;gap:14px;align-items:center}
-#s8 .forum-total b{font:400 62px/1 var(--f-pix);color:var(--g);text-shadow:var(--glow)}
-#s8 .forum-total small{font-size:18px;letter-spacing:1px;color:var(--dim)}
-#s8 .prize-details .forum-total{display:block}
-#s8 .prize-details .forum-total b{display:block;font-size:39px;margin-top:8px}
-#s8 .forum-details ol{list-style:none}
-#s8 .forum-details li{padding:13px 0;border-bottom:1px solid var(--line2);font:600 22px/1.2 var(--f-mono)}
-#s8 .zone-details li b{color:var(--g);margin-right:8px}
-#s8 .prize-details li{padding:14px 0}
-#s8 .prize-details li small{font-size:14px;color:var(--dim);margin-right:12px}
-#s8 .prize-details li strong{color:var(--g);font-size:23px}
-#s8 .prize-details li p{margin-top:6px}
 
 #s15 .art{inset:0;border:0;background:transparent;box-shadow:none}
 #s15 .art img{object-fit:cover}
@@ -507,6 +485,27 @@ body.nocur,body.nocur *{cursor:none!important}
 #s15 .signoff{top:633px;font:400 34px/1 var(--f-pix);color:var(--g);text-shadow:var(--glow)}
 #s15 .qr{top:727px;object-fit:contain;background:white;padding:7px}
 #s14 .gcard{top:276px;width:500px;height:425px;padding:38px 44px}.g1{left:100px}.g2{left:710px}.g3{left:1320px}.gcard .n{display:block;font:400 128px/1 var(--f-pix);color:var(--g);text-shadow:var(--glow);margin-bottom:32px}.gcard b{display:block;font-size:24px;color:var(--hi);letter-spacing:.12em}.gcard small{display:block;margin-top:18px;color:var(--dim);font-size:20px}.gbar{position:absolute;left:42px;right:42px;bottom:48px;height:20px;border:1px dashed var(--g2)}.gbar i{display:block;height:100%;background:var(--g);box-shadow:var(--glow)}.g-arrow{position:absolute;top:430px;color:var(--g);font:400 52px/1 var(--f-pix);text-shadow:var(--glow)}.ga1{left:620px}.ga2{left:1230px}#s14 .gcard.g4{left:100px;top:730px;width:500px;height:280px;padding:24px 38px;overflow:visible}.g4 .n{font-size:96px;line-height:1;margin-bottom:12px}.g4 b{display:block;margin-top:8px;font-size:26px;line-height:1.2;white-space:nowrap}.g4 .gbar{display:none}.gnext{left:710px;top:730px;width:1110px;height:280px;padding:28px 44px;border:2px dashed var(--g)}.gnext small{color:var(--dim);font-size:18px;letter-spacing:.14em}.gnext strong{display:block;margin:32px 0 0 20px;color:var(--g);font:400 48px/1 var(--f-pix);text-shadow:var(--glow)}
+/* Shymkent AI Forum: three video feeds with supporting figures */
+#s8 .forum-grid{position:absolute;inset:247px 100px auto;display:grid;grid-template-columns:276px repeat(3,minmax(0,1fr)) 276px;gap:26px;align-items:center}
+#s8 .forum-glow{position:absolute;inset:155px 0 90px;background:linear-gradient(180deg,transparent,rgba(0,74,34,.26) 26%,rgba(0,74,34,.26) 64%,transparent);pointer-events:none}
+#s8 .forum-card{position:relative;padding:26px 22px 20px;border:1px solid var(--line2);border-top:2px solid var(--g);background:rgba(2,17,9,.94);box-shadow:0 15px 55px rgba(0,0,0,.35)}
+#s8 .forum-card h3{font:600 18px/1.25 var(--f-mono);letter-spacing:.06em;color:var(--dim);margin-bottom:12px}
+#s8 .forum-card .metric{display:block;color:var(--g);font:400 44px/1 var(--f-pix);text-shadow:var(--glow);margin-bottom:17px;white-space:nowrap}
+#s8 .forum-card .zone-count{font-size:68px}
+#s8 .forum-card ol{list-style:none}
+#s8 .forum-card li{padding:13px 0;border-top:1px solid var(--line2);color:var(--hi);font:600 18px/1.3 var(--f-mono)}
+#s8 .forum-card li b{color:var(--g);margin-right:9px}
+#s8 .forum-card li small{display:flex;justify-content:space-between;gap:6px;color:var(--dim);font:600 14px/1.25 var(--f-mono);margin-bottom:5px}
+#s8 .forum-card li small strong{color:var(--g);white-space:nowrap}
+#s8 .video-card{min-width:0;display:flex;align-items:center;flex-direction:column;gap:19px}
+#s8 .phone{position:relative;width:308px;height:550px;padding:9px;border-radius:31px;background:#101b14;box-shadow:0 0 0 1px rgba(0,255,65,.57),0 14px 36px #000b}
+#s8 .phone .scr{border-radius:23px}
+#s8 .phone .notch{top:9px;width:84px;height:17px;margin-left:-42px}
+#s8 .phone .notch::after{top:6px;width:32px;margin-left:-16px}
+#s8 .video-card figcaption{text-align:center;color:var(--hi);font:600 22px/1.25 var(--f-mono);white-space:nowrap}
+#s8 .signal{position:absolute;z-index:10;top:0;left:0;right:0;height:2px;opacity:0;background:#b8ffd0;box-shadow:0 0 18px 2px var(--g);pointer-events:none}
+#s8 .video-card.go .signal{animation:forumSignal 900ms .3s ease-out both}
+@keyframes forumSignal{0%{top:0;opacity:0}17%{opacity:.85}92%{opacity:.42}100%{top:100%;opacity:0}}
 </style>
 </head>
 <body class="nocur">
@@ -732,23 +731,60 @@ body.nocur,body.nocur *{cursor:none!important}
 <section class="slide" id="s8" data-tr="rain">
      <h2 class="hd"><span class="gt">&gt;</span><span class="t" data-fx="decode" data-at="120">SHYMKENT AI FORUM</span><i class="cur">_</i></h2>
      <div class="hb"><i></i><i></i><i></i></div>
-     <div class="pn box" data-fx="panel" data-at="250"></div>
-     <div class="forum-details zone-details">
-       <h3 data-fx="decode" data-at="800">&gt; Forum Zones</h3>
-       <div class="forum-total" data-fx="up" data-at="1150"><b data-fx="count" data-at="1250">6</b><small>ЗОН ФОРУМА</small></div>
-       <ol><li data-fx="slide" data-at="1570"><b>01</b> Robo Zone</li><li data-fx="slide" data-at="1690"><b>02</b> Game Zone</li><li data-fx="slide" data-at="1810"><b>03</b> Startup Alley</li><li data-fx="slide" data-at="1930"><b>04</b> Stand Zone</li><li data-fx="slide" data-at="2050"><b>05</b> Main Stage</li><li data-fx="slide" data-at="2170"><b>06</b> Robo Football</li></ol>
+     <div class="forum-glow" aria-hidden="true"></div>
+     <div class="forum-grid">
+       <aside class="forum-card" data-fx="up" data-at="390">
+         <h3>ЗОНЫ ФОРУМА</h3>
+         <b class="metric zone-count" data-fx="count" data-at="800">6</b>
+         <ol>
+           <li data-fx="slide" data-at="1150"><b>01</b> Robo Zone</li>
+           <li data-fx="slide" data-at="1250"><b>02</b> Game Zone</li>
+           <li data-fx="slide" data-at="1350"><b>03</b> Startup Alley</li>
+           <li data-fx="slide" data-at="1450"><b>04</b> Stand Zone</li>
+           <li data-fx="slide" data-at="1550"><b>05</b> Main Stage</li>
+           <li data-fx="slide" data-at="1650"><b>06</b> Robo Football</li>
+         </ol>
+       </aside>
+       <figure class="video-card" data-fx="up" data-at="550">
+         <div class="phone">
+           <div class="scr">
+             <div class="vslot" data-fx="vid" data-video="zones" data-src="forum-zones.mp4" data-at="1120" data-label="Forum Zones"></div>
+             <span class="signal" aria-hidden="true"></span>
+           </div>
+           <div class="notch" aria-hidden="true"></div>
+         </div>
+         <figcaption>Forum Zones</figcaption>
+       </figure>
+       <figure class="video-card" data-fx="up" data-at="550">
+         <div class="phone">
+           <div class="scr">
+             <div class="vslot" data-fx="vid" data-video="dzhakishev" data-src="forum-dzhakishev.mp4" data-at="1120" data-label="Мухтар Джакишев"></div>
+             <span class="signal" aria-hidden="true"></span>
+           </div>
+           <div class="notch" aria-hidden="true"></div>
+         </div>
+         <figcaption>Мухтар Джакишев</figcaption>
+       </figure>
+       <figure class="video-card" data-fx="up" data-at="550">
+         <div class="phone">
+           <div class="scr">
+             <div class="vslot" data-fx="vid" data-video="medtech" data-src="forum-medtech.mp4" data-at="1120" data-label="MedTech Battle"></div>
+             <span class="signal" aria-hidden="true"></span>
+           </div>
+           <div class="notch" aria-hidden="true"></div>
+         </div>
+         <figcaption>MedTech Battle</figcaption>
+       </figure>
+       <aside class="forum-card" data-fx="up" data-at="890">
+         <h3>ПРИЗОВОЙ ФОНД</h3>
+         <b class="metric" data-fx="count" data-at="1280">1 000 000 ₸</b>
+         <ol>
+           <li data-fx="up" data-at="1290"><small>1 МЕСТО <strong>500 000 ₸</strong></small>Cardio Tracker</li>
+           <li data-fx="up" data-at="1420"><small>2 МЕСТО <strong>300 000 ₸</strong></small>Spectra</li>
+           <li data-fx="up" data-at="1550"><small>3 МЕСТО <strong>200 000 ₸</strong></small>Bracemotion</li>
+         </ol>
+       </aside>
      </div>
-     <div class="forum-details prize-details">
-       <h3 data-fx="decode" data-at="950">&gt; Medtech battle</h3>
-       <div class="forum-total" data-fx="up" data-at="1150"><small>ПРИЗОВОЙ ФОНД</small><b data-fx="count" data-at="1250">1 000 000 ₸</b></div>
-       <ol><li data-fx="up" data-at="1610"><small>1 МЕСТО</small><strong>500 000 ₸</strong><p>Cardio Tracker</p></li><li data-fx="up" data-at="1770"><small>2 МЕСТО</small><strong>300 000 ₸</strong><p>Spectra</p></li><li data-fx="up" data-at="1930"><small>3 МЕСТО</small><strong>200 000 ₸</strong><p>Bracemotion</p></li></ol>
-     </div>
-     <div class="phone pa" data-fx="up" data-at="450"><div class="scr">
-       <div class="vslot" data-fx="vid" data-video="zones" data-src="forum-zones.mp4" data-at="900"></div>
-     </div><div class="notch"></div></div>
-     <div class="phone pb" data-fx="up" data-at="600"><div class="scr">
-       <div class="vslot" data-fx="vid" data-video="medtech" data-src="forum-medtech.mp4" data-at="1050"></div>
-     </div><div class="notch"></div></div>
    </section>
 
 <section class="slide" id="s9" data-tr="glitch">
@@ -1046,6 +1082,7 @@ FX.vid = {
       const v = document.createElement('video');
       Object.assign(v, { muted: true, loop: true, playsInline: true, preload: 'auto', src: url });
       v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+      if (el.dataset.label) v.setAttribute('aria-label', el.dataset.label);
       el.appendChild(v); el._v = v;
     }
     el._v.currentTime = 0;
@@ -1378,7 +1415,12 @@ function show(n) {
     openingVideo.currentTime = 0;
     openingVideo.onended = () => { if (shown === 0 && want === 0) nav(1); };
   }
-  const demoMovie = $('.demoMovie', s); if (demoMovie) { demoMovie.currentTime = 0; demoMovie.play().catch(() => {}); }
+  const slideMovie = $('.demoMovie', s);
+  if (slideMovie) {
+    slideMovie.currentTime = 0;
+    slideMovie.muted = true;
+    slideMovie.play().catch(() => {});
+  }
   const run = (slideRun = new Run());
   let auto = 200;
   items.forEach(el => {
